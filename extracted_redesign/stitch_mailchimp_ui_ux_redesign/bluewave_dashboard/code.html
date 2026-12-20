@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {"darkMode":"class","theme":{"extend":{"colors":{"on-tertiary":"#ffffff","surface-container":"#eceef0","primary":"#0050cb","surface-bright":"#f7f9fb","on-secondary-container":"#55637d","surface-container-lowest":"#ffffff","tertiary-fixed":"#ffdbd0","error":"#ba1a1a","on-secondary-fixed-variant":"#39475f","primary-container":"#0066ff","surface":"#f7f9fb","secondary-fixed-dim":"#b9c7e4","on-error-container":"#93000a","inverse-primary":"#b3c5ff","on-error":"#ffffff","on-tertiary-fixed-variant":"#832600","tertiary-fixed-dim":"#ffb59d","outline-variant":"#c2c6d8","surface-container-highest":"#e0e3e5","error-container":"#ffdad6","surface-container-low":"#f2f4f6","on-secondary":"#ffffff","on-secondary-fixed":"#0d1c32","surface-container-high":"#e6e8ea","on-surface-variant":"#424656","on-tertiary-fixed":"#390c00","surface-variant":"#e0e3e5","secondary-container":"#d2e0fe","primary-fixed":"#dae1ff","on-background":"#191c1e","inverse-surface":"#2d3133","secondary":"#515f78","surface-tint":"#0054d6","on-primary-fixed":"#001849","outline":"#727687","on-surface":"#191c1e","on-primary-fixed-variant":"#003fa4","secondary-fixed":"#d6e3ff","surface-dim":"#d8dadc","primary-fixed-dim":"#b3c5ff","on-tertiary-container":"#fff6f4","on-primary":"#ffffff","tertiary":"#a33200","background":"#f7f9fb","inverse-on-surface":"#eff1f3","on-primary-container":"#f8f7ff","tertiary-container":"#cc4204"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-sm":"8px","margin":"32px","space-md":"16px","space-xl":"48px","space-xs":"4px","space-lg":"24px","gutter":"24px"},"fontFamily":{"label-sm":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"headline-md":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"label-md":["Inter"],"headline-xl":["Inter"],"body-sm":["Inter"]},"fontSize":{"label-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"headline-xl":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}};</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col pt-space-md pb-space-lg"><div class="px-space-lg mb-space-lg flex items-center justify-between"><span class="text-headline-sm font-headline font-bold text-primary tracking-tight">Bluewave</span></div><nav class="flex-1 px-space-md space-y-space-xs overflow-y-auto" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-xl"><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-all bg-primary-container text-on-primary-container font-bold rounded-xl" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">dashboard</span><span class="text-label-md">Dashboard</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="campaigns" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">campaign</span><span class="text-label-md">Campaigns</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="templates" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">description</span><span class="text-label-md">Templates</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="journeys" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">alt_route</span><span class="text-label-md">Journeys</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="audience-contacts" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">group</span><span class="text-label-md">Audience Contacts</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="segments" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">pie_chart</span><span class="text-label-md">Segments</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="inbox" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">inbox</span><span class="text-label-md">Inbox</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="forms" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">dynamic_form</span><span class="text-label-md">Forms</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="transactional" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">api</span><span class="text-label-md">Transactional</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="integrations" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">extension</span><span class="text-label-md">Integrations</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="connected-sites" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">globe</span><span class="text-label-md">Connected Sites</span></a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center flex-1 max-w-md bg-surface-container-low rounded-xl px-space-md py-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[20px] mr-space-sm">search</span><input class="bg-transparent border-none outline-none w-full text-body-sm text-on-surface placeholder:text-on-surface-variant" placeholder="Search anything..." type="text"/></div><div class="flex items-center space-x-space-md"><button class="w-10 h-10 rounded-full hover:bg-surface-container-high flex items-center justify-center transition-colors text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full p-space-xl space-y-space-xl">
+<!-- Welcome & Quick Actions Header -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-md text-on-surface-variant tracking-wider uppercase">Overview • Real-time Metrics</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mt-space-xs">Welcome back, Campaign Ops</h1>
+</div>
+<div class="flex items-center space-x-space-md">
+<button class="flex items-center px-space-md py-space-sm bg-surface-container-low hover:bg-surface-container text-on-surface rounded-xl transition-all font-label-md shadow-sm">
+<span class="material-symbols-outlined text-[18px] mr-space-sm">filter_list</span>
+<span>Last 30 Days</span>
+</button>
+<button class="flex items-center px-space-lg py-space-sm bg-primary hover:bg-primary-container text-on-primary rounded-xl transition-all font-label-md shadow-md">
+<span class="material-symbols-outlined text-[18px] mr-space-sm" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span>Create Campaign</span>
+</button>
+</div>
+</div>
+<!-- Key Performance Metrics Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Metric 1: Total Revenue -->
+<div class="flex flex-col justify-between bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-primary/5 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface-variant">Total Revenue</span>
+<span class="flex items-center text-label-sm text-emerald-600 bg-emerald-50 px-space-sm py-space-xs rounded-full">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_up</span> +18.2%
+        </span>
+</div>
+<div class="my-space-md">
+<span class="font-headline-xl text-headline-xl text-on-surface">$48,200</span>
+</div>
+<div class="flex items-center justify-between text-label-sm text-on-surface-variant">
+<span>vs. $40,800 prev. period</span>
+<span class="text-primary font-bold">Details</span>
+</div>
+</div>
+<!-- Metric 2: Open Rate -->
+<div class="flex flex-col justify-between bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-primary-container/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface-variant">Avg. Open Rate</span>
+<span class="flex items-center text-label-sm text-emerald-600 bg-emerald-50 px-space-sm py-space-xs rounded-full">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_up</span> +3.4%
+        </span>
+</div>
+<div class="my-space-md flex items-baseline space-x-space-sm">
+<span class="font-headline-xl text-headline-xl text-on-surface">24.8%</span>
+<span class="font-body-sm text-on-surface-variant">Benchmark: 21.2%</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 74%;"></div>
+</div>
+</div>
+<!-- Metric 3: Click Rate -->
+<div class="flex flex-col justify-between bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-secondary-container/20 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface-variant">Avg. Click Rate</span>
+<span class="flex items-center text-label-sm text-rose-600 bg-rose-50 px-space-sm py-space-xs rounded-full">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_down</span> -0.5%
+        </span>
+</div>
+<div class="my-space-md flex items-baseline space-x-space-sm">
+<span class="font-headline-xl text-headline-xl text-on-surface">4.2%</span>
+<span class="font-body-sm text-on-surface-variant">Benchmark: 3.8%</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 58%;"></div>
+</div>
+</div>
+</div>
+<!-- Charts Section: Campaign Performance & Audience Growth -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Campaign Performance Graph -->
+<div class="lg:col-span-8 flex flex-col bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Campaign Performance</h2>
+<p class="font-body-sm text-on-surface-variant">Email vs. SMS engagement volume over the last 7 days</p>
+</div>
+<div class="flex items-center space-x-space-md">
+<div class="flex items-center space-x-space-xs">
+<div class="w-3 h-3 rounded-full bg-primary"></div>
+<span class="font-label-sm text-on-surface-variant">Email</span>
+</div>
+<div class="flex items-center space-x-space-xs">
+<div class="w-3 h-3 rounded-full bg-secondary-fixed-dim"></div>
+<span class="font-label-sm text-on-surface-variant">SMS</span>
+</div>
+</div>
+</div>
+<!-- SVG Graph Placeholder -->
+<div class="w-full h-64 mt-space-sm flex items-end justify-between px-space-md pb-space-sm relative">
+<svg class="absolute inset-0 w-full h-full p-space-md overflow-visible" fill="none" viewbox="0 0 600 200">
+<!-- Background grid lines -->
+<line stroke="#eceef0" stroke-dasharray="4 4" x1="0" x2="600" y1="0" y2="0"></line>
+<line stroke="#eceef0" stroke-dasharray="4 4" x1="0" x2="600" y1="50" y2="50"></line>
+<line stroke="#eceef0" stroke-dasharray="4 4" x1="0" x2="600" y1="100" y2="100"></line>
+<line stroke="#eceef0" stroke-dasharray="4 4" x1="0" x2="600" y1="150" y2="150"></line>
+<!-- SMS Wave (secondary) -->
+<path d="M 0 130 Q 100 110, 200 120 T 400 90 T 600 70" fill="none" stroke="#b9c7e4" stroke-width="3"></path>
+<!-- Email Wave (primary) -->
+<path d="M 0 90 Q 100 40, 200 70 T 400 30 T 600 20" fill="none" stroke="#0050cb" stroke-width="3"></path>
+<!-- Gradient fill under Email wave -->
+<path d="M 0 90 Q 100 40, 200 70 T 400 30 T 600 20 L 600 200 L 0 200 Z" fill="url(#primaryGradient)" opacity="0.1"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="primaryGradient" x1="0" x2="0" y1="0" y2="200">
+<stop stop-color="#0050cb"></stop>
+<stop offset="1" stop-color="#f7f9fb" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+<div class="flex justify-between text-label-sm text-on-surface-variant pt-space-sm">
+<span>Mon</span>
+<span>Tue</span>
+<span>Wed</span>
+<span>Thu</span>
+<span>Fri</span>
+<span>Sat</span>
+<span>Sun</span>
+</div>
+</div>
+<!-- Audience Growth Chart -->
+<div class="lg:col-span-4 flex flex-col bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Audience Growth</h2>
+<p class="font-body-sm text-on-surface-variant">New subscribers</p>
+</div>
+<span class="text-primary font-bold font-label-sm">+1,420 this week</span>
+</div>
+<!-- Donut / Progress visual representation using flex & bars -->
+<div class="flex flex-col justify-center flex-1 space-y-space-md my-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-space-sm">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+</div>
+<div>
+<div class="font-label-md text-on-surface">Email Subscribers</div>
+<div class="font-body-sm text-on-surface-variant">84% of total growth</div>
+</div>
+</div>
+<span class="font-headline-sm text-on-surface">+1,192</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 84%;"></div>
+</div>
+<div class="flex items-center justify-between pt-space-sm">
+<div class="flex items-center space-x-space-sm">
+<div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">sms</span>
+</div>
+<div>
+<div class="font-label-md text-on-surface">SMS Subscribers</div>
+<div class="font-body-sm text-on-surface-variant">16% of total growth</div>
+</div>
+</div>
+<span class="font-headline-sm text-on-surface">+228</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-secondary-fixed-dim h-full rounded-full" style="width: 16%;"></div>
+</div>
+</div>
+<div class="pt-space-md text-center">
+<button class="w-full py-space-sm bg-surface-container-low hover:bg-surface-container text-on-surface rounded-xl font-label-md transition-all">
+          View Audience Segments
+        </button>
+</div>
+</div>
+</div>
+<!-- Bottom Section: Quick Actions & Recent Activity Feed -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Quick Action Shortcuts -->
+<div class="lg:col-span-4 flex flex-col bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">Quick Actions</h2>
+<div class="flex flex-col space-y-space-sm">
+<a class="flex items-center justify-between p-space-md bg-surface-container-low hover:bg-surface-container rounded-xl transition-all group" href="#">
+<div class="flex items-center space-x-space-md">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">campaign</span>
+</div>
+<div>
+<div class="font-label-md text-on-surface">Launch Email Blast</div>
+<div class="font-body-sm text-on-surface-variant">Create broadcast campaign</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">arrow_forward_ios</span>
+</a>
+<a class="flex items-center justify-between p-space-md bg-surface-container-low hover:bg-surface-container rounded-xl transition-all group" href="#">
+<div class="flex items-center space-x-space-md">
+<div class="w-10 h-10 rounded-xl bg-secondary-container text-on-secondary-fixed flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">alt_route</span>
+</div>
+<div>
+<div class="font-label-md text-on-surface">Build Automation Flow</div>
+<div class="font-body-sm text-on-surface-variant">Drip sequences & triggers</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">arrow_forward_ios</span>
+</a>
+<a class="flex items-center justify-between p-space-md bg-surface-container-low hover:bg-surface-container rounded-xl transition-all group" href="#">
+<div class="flex items-center space-x-space-md">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">group_add</span>
+</div>
+<div>
+<div class="font-label-md text-on-surface">Import Contact List</div>
+<div class="font-body-sm text-on-surface-variant">CSV or CRM sync</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">arrow_forward_ios</span>
+</a>
+</div>
+</div>
+<!-- Recent Activity Feed -->
+<div class="lg:col-span-8 flex flex-col bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Recent Activity Feed</h2>
+<p class="font-body-sm text-on-surface-variant">Live event log across all connected channels</p>
+</div>
+<span class="text-label-sm text-primary font-bold cursor-pointer hover:underline">View All Log</span>
+</div>
+<div class="flex flex-col space-y-space-md">
+<!-- Feed Item 1 -->
+<div class="flex items-start space-x-space-md pb-space-md border-b border-surface-container-low last:border-0 last:pb-0">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">send</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface truncate">Campaign "Spring Promotion #4" dispatched</span>
+<span class="font-label-sm text-on-surface-variant shrink-0">12m ago</span>
+</div>
+<p class="font-body-sm text-on-surface-variant mt-space-xs">Successfully delivered to 45,200 recipients with 99.4% delivery rate.</p>
+</div>
+</div>
+<!-- Feed Item 2 -->
+<div class="flex items-start space-x-space-md pb-space-md border-b border-surface-container-low last:border-0 last:pb-0">
+<div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">person_add</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface truncate">New segment threshold reached</span>
+<span class="font-label-sm text-on-surface-variant shrink-0">1h ago</span>
+</div>
+<p class="font-body-sm text-on-surface-variant mt-space-xs">VIP High-Intent segment crossed 10,000 active subscribers.</p>
+</div>
+</div>
+<!-- Feed Item 3 -->
+<div class="flex items-start space-x-space-md pb-space-md border-b border-surface-container-low last:border-0 last:pb-0">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">sms</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface truncate">SMS Flash Sale triggered</span>
+<span class="font-label-sm text-on-surface-variant shrink-0">3h ago</span>
+</div>
+<p class="font-body-sm text-on-surface-variant mt-space-xs">Automated trigger sent to 8,400 mobile subscribers. CTR currently at 6.8%.</p>
+</div>
+</div>
+<!-- Feed Item 4 -->
+<div class="flex items-start space-x-space-md">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">settings_accessibility</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface truncate">Webhook integrated successfully</span>
+<span class="font-label-sm text-on-surface-variant shrink-0">5h ago</span>
+</div>
+<p class="font-body-sm text-on-surface-variant mt-space-xs">Connected site "shop.bluewave.io" synced customer purchase events.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

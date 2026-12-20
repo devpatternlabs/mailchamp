@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="web_standard" name="shell-type"/>
+<style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style>
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "inverse-surface": "#2d3133",
+          "on-tertiary-fixed-variant": "#832600",
+          "surface-container": "#eceef0",
+          "primary-container": "#0066ff",
+          "on-background": "#191c1e",
+          "primary-fixed-dim": "#b3c5ff",
+          "on-primary-fixed": "#001849",
+          "surface-container-high": "#e6e8ea",
+          "on-surface-variant": "#424656",
+          "inverse-primary": "#b3c5ff",
+          "surface-container-low": "#f2f4f6",
+          "on-secondary-container": "#55637d",
+          "error": "#ba1a1a",
+          "on-surface": "#191c1e",
+          "on-secondary-fixed": "#0d1c32",
+          "on-error-container": "#93000a",
+          "surface": "#f7f9fb",
+          "tertiary-fixed": "#ffdbd0",
+          "secondary-container": "#d2e0fe",
+          "outline": "#727687",
+          "on-primary": "#ffffff",
+          "on-tertiary": "#ffffff",
+          "error-container": "#ffdad6",
+          "on-primary-fixed-variant": "#003fa4",
+          "inverse-on-surface": "#eff1f3",
+          "on-tertiary-fixed": "#390c00",
+          "surface-dim": "#d8dadc",
+          "on-tertiary-container": "#fff6f4",
+          "tertiary-container": "#cc4204",
+          "on-primary-container": "#f8f7ff",
+          "surface-container-highest": "#e0e3e5",
+          "surface-bright": "#f7f9fb",
+          "primary": "#0050cb",
+          "primary-fixed": "#dae1ff",
+          "tertiary-fixed-dim": "#ffb59d",
+          "on-error": "#ffffff",
+          "secondary": "#515f78",
+          "outline-variant": "#c2c6d8",
+          "surface-container-lowest": "#ffffff",
+          "secondary-fixed-dim": "#b9c7e4",
+          "on-secondary-fixed-variant": "#39475f",
+          "surface-variant": "#e0e3e5",
+          "surface-tint": "#0054d6",
+          "secondary-fixed": "#d6e3ff",
+          "on-secondary": "#ffffff",
+          "tertiary": "#a33200",
+          "background": "#f7f9fb"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-sm": "8px",
+          "margin": "32px",
+          "gutter": "24px",
+          "space-md": "16px",
+          "space-xl": "48px",
+          "space-xs": "4px",
+          "space-lg": "24px"
+        },
+        "fontFamily": {
+          "body-md": ["Inter"],
+          "label-sm": ["Inter"],
+          "headline-md": ["Inter"],
+          "body-lg": ["Inter"],
+          "headline-xl": ["Inter"],
+          "body-sm": ["Inter"],
+          "headline-sm": ["Inter"],
+          "headline-lg": ["Inter"],
+          "label-md": ["Inter"]
+        },
+        "fontSize": {
+          "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+          "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+          "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+          "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+          "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+          "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "headline-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+          "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "500"}]
+        }
+      },
+    },
+  }
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+<div class="h-16 max-w-7xl mx-auto px-gutter flex items-center justify-between">
+<div class="flex items-center gap-space-xl">
+<span class="font-headline-sm font-bold text-on-surface tracking-tight">Bluewave</span>
+<nav class="hidden md:flex items-center gap-space-lg" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg">
+<a aria-current="page" class="transition-colors bg-primary-container text-on-primary-container font-bold rounded-lg px-3 py-1.5" data-path="solutions" href="#">Solutions</a>
+<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="#">Pricing</a>
+<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resources" href="#">Resources</a>
+<a class="text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="integrations" href="#">Integrations</a>
+</nav>
+</div>
+<div class="flex items-center gap-space-md">
+<a class="hidden sm:inline-flex items-center px-space-md py-space-sm bg-primary-container text-on-primary-container font-label-md rounded hover:bg-primary hover:text-on-primary transition-colors" data-path="free-trial" href="#">Free Trial</a>
+<div class="flex items-center gap-space-xs p-space-xs rounded-full hover:bg-surface-container-high cursor-pointer">
+<img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrD1cU_PwT6er4cgtFdXJGXxC1o-OHRZgkaKXE6CRUHv5kwoBDs8ZjRp6ZObGe7atwwIJpHBj8mRcAdySxyDCPd7_prIzYJ9vjhHf8EBU_xUETUb_8CHFW3mtJMhPduKGIBlh0gpd_z5MaUZtRq6idPrzOGJuiWRyA73xZmmbML8jmOHtkAa8EU9WiUxR9jggLda0xJ_wWztWRSf8JKG6OO6YJQqIpmQm0Smlfne32JP"/>
+<span class="material-symbols-outlined text-on-surface-variant text-sm">expand_more</span>
+</div>
+</div>
+</div>
+</header>
+<main class="w-full pt-16 bg-surface">
+<div class="flex flex-col w-full">
+<!-- Hero Section -->
+<section class="relative w-full bg-surface-container-low pt-space-xl pb-space-xl overflow-hidden">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-7 flex flex-col items-start gap-space-lg">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs bg-primary-container text-on-primary-container rounded-full text-label-sm font-bold">
+<span class="material-symbols-outlined text-sm">bolt</span>
+<span>BLUEWAVE INTELLIGENCE POWERED</span>
+</div>
+<h1 class="text-headline-xl text-on-surface font-headline-xl">
+          Turn ideas into <br/>emails &amp; SMS <span class="underline decoration-primary-container decoration-4 underline-offset-8">that connect</span>
+</h1>
+<p class="text-body-lg text-on-surface-variant max-w-xl">
+          Bluewave with advanced analytics can help surface your next opportunity, like winning back customers who’ve gone quiet.
+        </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<a class="px-space-xl py-space-md bg-primary-container text-on-primary-container font-label-md font-bold rounded shadow-sm hover:bg-primary hover:text-on-primary transition-all" href="#">
+            Start Free Trial
+          </a>
+<a class="px-space-xl py-space-md bg-surface text-on-surface font-label-md font-bold rounded border-2 border-on-surface hover:bg-surface-container-high transition-all" href="#">
+            Find the right plan
+          </a>
+</div>
+<div class="flex items-center gap-space-sm pt-space-md text-body-sm text-on-surface-variant">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span>Based on <strong>33,000+</strong> reviews across G2, Capterra, and Trustradius</span>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="absolute -inset-4 bg-primary/10 rounded-full blur-2xl -z-10"></div>
+<div class="bg-surface-container-highest p-space-md rounded-xl shadow-xl border-2 border-on-surface transform rotate-1 hover:rotate-0 transition-transform">
+<div class="w-full h-80 bg-cover bg-center rounded-lg" data-alt="A sleek modern laptop displaying a high-contrast marketing dashboard with vibrant analytics charts, glowing blue metric cards, and clean typography set against a warm minimalist desk background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCutm3mBkxraOWw8_iWIFj2FX96TFmC1FROt64V29cQQhh_iNuscPZTo3L7x-39NgTgISkfEB4UU1gv2xBDd1Nz4A-2ZyUXbkhu3X97MFdt6UK-QwmYBq1ab5Z6AK_u8EVcMF-QrxCIu7zp2M5omnwMw6up5gaWBddhcR5XKBx_TnPHEF2W29QkxjquT_IYVWijGdznB21xoCM3rly9KhLsxRY0z29P3L5zeN8jklM')"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Feature Tabs -->
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<h2 class="text-headline-lg text-on-surface font-headline-lg mb-space-sm">Everything you need to grow</h2>
+<p class="text-body-md text-on-surface-variant">Explore powerful marketing tools designed to scale your business effortlessly.</p>
+</div>
+<div class="flex justify-center gap-space-sm mb-space-xl overflow-x-auto pb-space-sm">
+<button class="px-space-md py-space-sm bg-primary-container text-on-primary-container font-label-md font-bold rounded-full shadow-sm">Email Marketing</button>
+<button class="px-space-md py-space-sm bg-surface-alt text-on-surface-variant font-label-md font-bold rounded-full hover:bg-surface-container-high transition-colors">SMS Campaigns</button>
+<button class="px-space-md py-space-sm bg-surface-alt text-on-surface-variant font-label-md font-bold rounded-full hover:bg-surface-container-high transition-colors">AI Tools</button>
+<button class="px-space-md py-space-sm bg-surface-alt text-on-surface-variant font-label-md font-bold rounded-full hover:bg-surface-container-high transition-colors">Automations</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container-low p-space-xl rounded-xl border-2 border-on-surface flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-3xl mb-space-md">mail</span>
+<h3 class="text-headline-sm text-on-surface font-headline-sm mb-space-sm">Behavioral Targeting</h3>
+<p class="text-body-sm text-on-surface-variant">Send the right message at the exact right moment based on user purchase history and site activity.</p>
+</div>
+<a class="mt-space-lg text-body-sm font-bold text-primary flex items-center gap-space-xs hover:underline" href="#">
+            Learn more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="bg-surface-container-low p-space-xl rounded-xl border-2 border-on-surface flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary text-3xl mb-space-md">sms</span>
+<h3 class="text-headline-sm text-on-surface font-headline-sm mb-space-sm">Direct SMS Reach</h3>
+<p class="text-body-sm text-on-surface-variant">Engage customers instantly on their mobile devices with high-conversion text message campaigns.</p>
+</div>
+<a class="mt-space-lg text-body-sm font-bold text-secondary flex items-center gap-space-xs hover:underline" href="#">
+            Learn more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="bg-surface-container-low p-space-xl rounded-xl border-2 border-on-surface flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-tertiary text-3xl mb-space-md">psychology</span>
+<h3 class="text-headline-sm text-on-surface font-headline-sm mb-space-sm">Bluewave AI Assist</h3>
+<p class="text-body-sm text-on-surface-variant">Generate professional copy, subject lines, and entire campaign layouts in seconds with advanced AI.</p>
+</div>
+<a class="mt-space-lg text-body-sm font-bold text-tertiary flex items-center gap-space-xs hover:underline" href="#">
+            Learn more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Product Tour Banner -->
+<section class="w-full py-space-xl bg-surface-container-high">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-space-xl items-center">
+<div class="flex flex-col gap-space-md">
+<span class="text-label-sm font-bold text-on-surface-variant uppercase tracking-wider">Product Demo</span>
+<h2 class="text-headline-lg text-on-surface font-headline-lg">Take an interactive product tour</h2>
+<p class="text-body-md text-on-surface-variant">
+          See how Bluewave helps businesses organize audiences, design emails, and use AI-powered tools to save time. The tour takes just a few minutes and there's no signup required.
+        </p>
+<div class="flex gap-space-md pt-space-sm">
+<button class="px-space-md py-space-sm bg-primary-container text-on-primary-container font-label-md font-bold rounded shadow-sm">Bluewave 101</button>
+<button class="px-space-md py-space-sm bg-surface text-on-surface font-label-md rounded border border-on-surface-variant">Email Marketing</button>
+<button class="px-space-md py-space-sm bg-surface text-on-surface font-label-md rounded border border-on-surface-variant">Claude AI</button>
+</div>
+</div>
+<div class="bg-surface p-space-lg rounded-xl border-2 border-on-surface shadow-md">
+<div class="w-full h-72 bg-cover bg-center rounded-lg mb-space-md" data-alt="A clean interactive software demonstration interface showing email builder components, drag and drop content blocks, and real-time preview options." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAYoM10aywDVPNchuI7ai1GK9huMUbMnvY9Am4xULeed9RiS5P8JdLT9yciNieT_3HsSVPBuisU5aj9d-6s3uPrMl0lDRQTssm3ycbf6Grc-lVPT655eylZHyZixSAmINljeBnCg8D52Q4SrUOxIKfIX8n1yF0Z2P38nqw0UncF0jJJ5qLTI17vxzCzu-uQAMf958QFHmbkERsaoGdkW7FdA3uuS-uf5DE3Dc-atmI')"></div>
+<div class="flex justify-between items-center">
+<span class="text-body-sm text-on-surface-variant">No signup required • 3 min demo</span>
+<a class="px-space-md py-space-xs bg-primary-container text-on-primary-container text-body-sm font-bold rounded" href="#">Launch Tour</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Transparent Pricing Section -->
+<section class="w-full py-space-xl bg-surface-dim">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="text-label-sm font-bold text-primary uppercase tracking-wider">Flexible Plans</span>
+<h2 class="text-headline-lg text-on-surface font-headline-lg mt-space-xs mb-space-sm">Try our Standard plan for free!</h2>
+<p class="text-body-md text-on-surface-variant">Find out why customers see up to 27x ROI using the Standard plan with a 14-day trial.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-xl">
+<!-- Standard Card -->
+<div class="bg-surface p-space-xl rounded-xl border-2 border-on-surface shadow-xl flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-space-md">
+<div>
+<h3 class="text-headline-md text-on-surface font-headline-md">Standard</h3>
+<p class="text-body-sm text-on-surface-variant">Send up to 6,000 emails each month.</p>
+</div>
+<span class="px-space-sm py-space-xs bg-primary-container text-on-primary-container text-label-sm font-bold rounded">Popular</span>
+</div>
+<div class="my-space-lg">
+<span class="text-4xl font-bold text-on-surface">$20</span>
+<span class="text-body-sm text-on-surface-variant">/mo for 12 months</span>
+</div>
+<ul class="flex flex-col gap-space-sm mb-space-xl text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Generative AI features</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Actionable insights &amp; funnels</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Enhanced automations</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Custom-coded email templates</li>
+</ul>
+</div>
+<a class="w-full py-space-md bg-primary-container text-on-primary-container font-label-md font-bold text-center rounded hover:bg-primary hover:text-on-primary transition-colors" href="#">
+            Start Free Trial
+          </a>
+</div>
+<!-- Premium Card -->
+<div class="bg-surface p-space-xl rounded-xl border-2 border-on-surface shadow-xl flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-space-md">
+<div>
+<h3 class="text-headline-md text-on-surface font-headline-md">Premium</h3>
+<p class="text-body-sm text-on-surface-variant">Send up to 150,000 emails each month.</p>
+</div>
+<span class="px-space-sm py-space-xs bg-surface-container-high text-on-surface text-label-sm font-bold rounded">Enterprise</span>
+</div>
+<div class="my-space-lg">
+<span class="text-4xl font-bold text-on-surface">$350</span>
+<span class="text-body-sm text-on-surface-variant">/mo for 12 months</span>
+</div>
+<ul class="flex flex-col gap-space-sm mb-space-xl text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Phone &amp; Priority Support</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Multivariate &amp; A/B Testing</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Dedicated Personalized Onboarding</li>
+<li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-sm">check</span> Predictive Segmentation</li>
+</ul>
+</div>
+<a class="w-full py-space-md bg-surface text-on-surface font-label-md font-bold text-center rounded border-2 border-on-surface hover:bg-surface-container-high transition-colors" href="#">
+            Contact Sales
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Integrations Grid Section -->
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter text-center">
+<h2 class="text-headline-lg text-on-surface font-headline-lg mb-space-sm">One marketing platform to unite 300+ apps</h2>
+<p class="text-body-md text-on-surface-variant max-w-xl mx-auto mb-space-xl">Bluewave integrates with hundreds of tools to help you save time and get more done.</p>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-space-md">
+<div class="p-space-lg bg-surface-container-low rounded-lg border border-outline-variant flex flex-col items-center justify-center gap-space-sm hover:border-on-surface transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">storefront</span>
+<span class="text-body-sm font-bold text-on-surface">Shopify</span>
+</div>
+<div class="p-space-lg bg-surface-container-low rounded-lg border border-outline-variant flex flex-col items-center justify-center gap-space-sm hover:border-on-surface transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">palette</span>
+<span class="text-body-sm font-bold text-on-surface">Canva</span>
+</div>
+<div class="p-space-lg bg-surface-container-low rounded-lg border border-outline-variant flex flex-col items-center justify-center gap-space-sm hover:border-on-surface transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">hub</span>
+<span class="text-body-sm font-bold text-on-surface">Salesforce</span>
+</div>
+<div class="p-space-lg bg-surface-container-low rounded-lg border border-outline-variant flex flex-col items-center justify-center gap-space-sm hover:border-on-surface transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">credit_card</span>
+<span class="text-body-sm font-bold text-on-surface">Stripe</span>
+</div>
+<div class="p-space-lg bg-surface-container-low rounded-lg border border-outline-variant flex flex-col items-center justify-center gap-space-sm hover:border-on-surface transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">web</span>
+<span class="text-body-sm font-bold text-on-surface">WordPress</span>
+</div>
+<div class="p-space-lg bg-surface-container-low rounded-lg border border-outline-variant flex flex-col items-center justify-center gap-space-sm hover:border-on-surface transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary">bolt</span>
+<span class="text-body-sm font-bold text-on-surface">Zapier</span>
+</div>
+</div>
+<div class="mt-space-xl">
+<a class="inline-flex items-center gap-space-xs text-body-md font-bold text-primary hover:underline" href="#">
+          View all 300+ integrations <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-space-md text-on-surface-variant text-body-sm">
+<span>© 2024 Bluewave Marketing Platform. All rights reserved.</span>
+<div class="flex gap-space-lg">
+<a class="hover:text-on-surface" href="#">Privacy</a>
+<a class="hover:text-on-surface" href="#">Terms</a>
+<a class="hover:text-on-surface" href="#">Sitemap</a>
+</div>
+</div>
+</footer>
+</body></html>

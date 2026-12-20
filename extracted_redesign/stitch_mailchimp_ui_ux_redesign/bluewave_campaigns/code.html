@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {"darkMode":"class","theme":{"extend":{"colors":{"on-tertiary":"#ffffff","surface-container":"#eceef0","primary":"#0050cb","surface-bright":"#f7f9fb","on-secondary-container":"#55637d","surface-container-lowest":"#ffffff","tertiary-fixed":"#ffdbd0","error":"#ba1a1a","on-secondary-fixed-variant":"#39475f","primary-container":"#0066ff","surface":"#f7f9fb","secondary-fixed-dim":"#b9c7e4","on-error-container":"#93000a","inverse-primary":"#b3c5ff","on-error":"#ffffff","on-tertiary-fixed-variant":"#832600","tertiary-fixed-dim":"#ffb59d","outline-variant":"#c2c6d8","surface-container-highest":"#e0e3e5","error-container":"#ffdad6","surface-container-low":"#f2f4f6","on-secondary":"#ffffff","on-secondary-fixed":"#0d1c32","surface-container-high":"#e6e8ea","on-surface-variant":"#424656","on-tertiary-fixed":"#390c00","surface-variant":"#e0e3e5","secondary-container":"#d2e0fe","primary-fixed":"#dae1ff","on-background":"#191c1e","inverse-surface":"#2d3133","secondary":"#515f78","surface-tint":"#0054d6","on-primary-fixed":"#001849","outline":"#727687","on-surface":"#191c1e","on-primary-fixed-variant":"#003fa4","secondary-fixed":"#d6e3ff","surface-dim":"#d8dadc","primary-fixed-dim":"#b3c5ff","on-tertiary-container":"#fff6f4","on-primary":"#ffffff","tertiary":"#a33200","background":"#f7f9fb","inverse-on-surface":"#eff1f3","on-primary-container":"#f8f7ff","tertiary-container":"#cc4204"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-sm":"8px","margin":"32px","space-md":"16px","space-xl":"48px","space-xs":"4px","space-lg":"24px","gutter":"24px"},"fontFamily":{"label-sm":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"headline-md":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"label-md":["Inter"],"headline-xl":["Inter"],"body-sm":["Inter"]},"fontSize":{"label-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"headline-xl":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}};</script><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col pt-space-md pb-space-lg"><div class="px-space-lg mb-space-lg flex items-center justify-between"><span class="text-headline-sm font-headline font-bold text-primary tracking-tight">Bluewave</span></div><nav class="flex-1 px-space-md space-y-space-xs overflow-y-auto" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-xl"><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">dashboard</span><span class="text-label-md">Dashboard</span></a><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-all bg-primary-container text-on-primary-container font-bold rounded-xl" data-path="campaigns" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">campaign</span><span class="text-label-md">Campaigns</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="templates" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">description</span><span class="text-label-md">Templates</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="journeys" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">alt_route</span><span class="text-label-md">Journeys</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="audience-contacts" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">group</span><span class="text-label-md">Audience Contacts</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="segments" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">pie_chart</span><span class="text-label-md">Segments</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="inbox" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">inbox</span><span class="text-label-md">Inbox</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="forms" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">dynamic_form</span><span class="text-label-md">Forms</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="transactional" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">api</span><span class="text-label-md">Transactional</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="integrations" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">extension</span><span class="text-label-md">Integrations</span></a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="connected-sites" href="#"><span class="material-symbols-outlined mr-space-sm text-[20px]">globe</span><span class="text-label-md">Connected Sites</span></a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center flex-1 max-w-md bg-surface-container-low rounded-xl px-space-md py-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[20px] mr-space-sm">search</span><input class="bg-transparent border-none outline-none w-full text-body-sm text-on-surface placeholder:text-on-surface-variant" placeholder="Search anything..." type="text"/></div><div class="flex items-center space-x-space-md"><button class="w-10 h-10 rounded-full hover:bg-surface-container-high flex items-center justify-center transition-colors text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Banner / Header Segment -->
+<div class="px-space-lg pt-space-lg pb-space-md flex flex-col md:flex-row md:items-center md:justify-between gap-space-md bg-surface-container-lowest">
+<div>
+<div class="flex items-center space-x-space-sm mb-space-xs">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-primary">Marketing Automation</span>
+<span class="text-outline">/</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Campaigns</span>
+</div>
+<h1 class="text-headline-lg font-headline-lg text-on-surface">Campaign Management</h1>
+</div>
+<div class="flex items-center space-x-space-md">
+<button class="bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary px-space-md py-space-sm rounded-xl font-label-md transition-all flex items-center space-x-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Create Campaign</span>
+</button>
+</div>
+</div>
+<!-- Metric Overview Cards -->
+<div class="px-space-lg py-space-md grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<span class="text-label-md font-label-md text-on-surface-variant">Total Campaigns</span>
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">campaign</span>
+</div>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="text-headline-md font-headline-md text-on-surface">142</span>
+<span class="text-label-sm font-label-sm text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full flex items-center">
+<span class="material-symbols-outlined text-[14px] mr-0.5">trending_up</span> +12%
+        </span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<span class="text-label-md font-label-md text-on-surface-variant">Avg. Open Rate</span>
+<div class="w-10 h-10 rounded-xl bg-secondary-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="text-headline-md font-headline-md text-on-surface">48.4%</span>
+<span class="text-label-sm font-label-sm text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full flex items-center">
+<span class="material-symbols-outlined text-[14px] mr-0.5">trending_up</span> +4.1%
+        </span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<span class="text-label-md font-label-md text-on-surface-variant">Click-Through Rate</span>
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">ads_click</span>
+</div>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="text-headline-md font-headline-md text-on-surface">18.9%</span>
+<span class="text-label-sm font-label-sm text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full flex items-center">
+<span class="material-symbols-outlined text-[14px] mr-0.5">trending_up</span> +2.3%
+        </span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<span class="text-label-md font-label-md text-on-surface-variant">SMS Delivery</span>
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">sms</span>
+</div>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="text-headline-md font-headline-md text-on-surface">99.8%</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded-full">Optimal</span>
+</div>
+</div>
+</div>
+<!-- Search and Filter Toolbar -->
+<div class="px-space-lg py-space-sm flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-space-md">
+<!-- Filter Tabs -->
+<div class="flex items-center space-x-space-xs overflow-x-auto pb-2 lg:pb-0">
+<button class="px-space-md py-space-sm rounded-xl font-label-md bg-primary text-on-primary shadow-sm transition-all whitespace-nowrap">All Campaigns (142)</button>
+<button class="px-space-md py-space-sm rounded-xl font-label-md text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap">Sent (98)</button>
+<button class="px-space-md py-space-sm rounded-xl font-label-md text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap">Scheduled (12)</button>
+<button class="px-space-md py-space-sm rounded-xl font-label-md text-on-surface-variant hover:bg-surface-container-high transition-all whitespace-nowrap">Drafts (32)</button>
+</div>
+<!-- Right Controls -->
+<div class="flex items-center space-x-space-md">
+<div class="relative flex-1 lg:w-72">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-[20px] text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-lowest text-body-sm text-on-surface pl-10 pr-4 py-2.5 rounded-xl outline-none focus:ring-2 focus:ring-primary transition-all shadow-sm" placeholder="Filter campaigns..." type="text"/>
+</div>
+<div class="flex items-center space-x-space-xs bg-surface-container-lowest p-1 rounded-xl shadow-sm">
+<button class="p-2 rounded-lg bg-surface-container text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">view_list</span></button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">grid_view</span></button>
+</div>
+</div>
+</div>
+<!-- Campaigns Table Section -->
+<div class="px-space-lg py-space-md">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm uppercase tracking-wider">
+<th class="py-space-md px-space-lg">Campaign Details</th>
+<th class="py-space-md px-space-md">Channel</th>
+<th class="py-space-md px-space-md">Status</th>
+<th class="py-space-md px-space-md">Audience</th>
+<th class="py-space-md px-space-md">Performance</th>
+<th class="py-space-md px-space-lg text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low text-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="py-space-md px-space-lg">
+<div class="flex items-start space-x-space-md">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+<div>
+<a class="font-label-md text-on-surface hover:text-primary transition-colors block" href="#">Q3 Enterprise Product Launch - VIP Segment</a>
+<span class="text-body-sm text-on-surface-variant">Sent Oct 24, 2023 at 09:30 AM</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-secondary-container text-on-secondary-container">Email</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-emerald-50 text-emerald-700">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1.5"></span> Sent
+                </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="text-body-sm font-label-sm">24,500</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col space-y-1">
+<div class="flex justify-between text-label-sm">
+<span class="text-on-surface-variant">Open: <strong class="text-on-surface">64.2%</strong></span>
+<span class="text-on-surface-variant">Click: <strong class="text-on-surface">28.1%</strong></span>
+</div>
+<div class="w-32 bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 64%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end space-x-space-sm opacity-90 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="View Analytics"><span class="material-symbols-outlined text-[20px]">analytics</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="Duplicate"><span class="material-symbols-outlined text-[20px]">content_copy</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="More Options"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="py-space-md px-space-lg">
+<div class="flex items-start space-x-space-md">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">sms</span>
+</div>
+<div>
+<a class="font-label-md text-on-surface hover:text-primary transition-colors block" href="#">Flash Sale: 40% Off Cloud Hosting (SMS)</a>
+<span class="text-body-sm text-on-surface-variant">Scheduled for tomorrow, 02:00 PM</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-tertiary-fixed text-on-tertiary-fixed">SMS</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-amber-50 text-amber-700">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500 mr-1.5"></span> Scheduled
+                </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="text-body-sm font-label-sm">8,200</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="text-body-sm text-on-surface-variant italic">Pending dispatch</span>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end space-x-space-sm opacity-90 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="Edit Campaign"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="Duplicate"><span class="material-symbols-outlined text-[20px]">content_copy</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="More Options"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="py-space-md px-space-lg">
+<div class="flex items-start space-x-space-md">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface-variant flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</div>
+<div>
+<a class="font-label-md text-on-surface hover:text-primary transition-colors block" href="#">Monthly Developer Newsletter #48</a>
+<span class="text-body-sm text-on-surface-variant">Last modified 2 hours ago</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-secondary-container text-on-secondary-container">Email</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-surface-container-high text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-outline mr-1.5"></span> Draft
+                </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="text-body-sm font-label-sm">15,000</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="text-body-sm text-on-surface-variant italic">Not applicable</span>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end space-x-space-sm opacity-90 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="Edit Draft"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="Duplicate"><span class="material-symbols-outlined text-[20px]">content_copy</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="Delete"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="py-space-md px-space-lg">
+<div class="flex items-start space-x-space-md">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+<div>
+<a class="font-label-md text-on-surface hover:text-primary transition-colors block" href="#">Security Update & Maintenance Notice</a>
+<span class="text-body-sm text-on-surface-variant">Sent Oct 18, 2023 at 11:15 PM</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-secondary-container text-on-secondary-container">Email</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-emerald-50 text-emerald-700">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1.5"></span> Sent
+                </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="text-body-sm font-label-sm">45,200</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col space-y-1">
+<div class="flex justify-between text-label-sm">
+<span class="text-on-surface-variant">Open: <strong class="text-on-surface">82.5%</strong></span>
+<span class="text-on-surface-variant">Click: <strong class="text-on-surface">45.0%</strong></span>
+</div>
+<div class="w-32 bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 82%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end space-x-space-sm opacity-90 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="View Analytics"><span class="material-symbols-outlined text-[20px]">analytics</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="Duplicate"><span class="material-symbols-outlined text-[20px]">content_copy</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="More Options"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="py-space-md px-space-lg">
+<div class="flex items-start space-x-space-md">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">sms</span>
+</div>
+<div>
+<a class="font-label-md text-on-surface hover:text-primary transition-colors block" href="#">Webinar Reminder: Scaling Cloud Workloads</a>
+<span class="text-body-sm text-on-surface-variant">Sent Oct 15, 2023 at 08:00 AM</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-tertiary-fixed text-on-tertiary-fixed">SMS</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-label-sm bg-emerald-50 text-emerald-700">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1.5"></span> Sent
+                </span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="text-body-sm font-label-sm">3,400</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col space-y-1">
+<div class="flex justify-between text-label-sm">
+<span class="text-on-surface-variant">Delivery: <strong class="text-on-surface">99.1%</strong></span>
+<span class="text-on-surface-variant">Click: <strong class="text-on-surface">14.3%</strong></span>
+</div>
+<div class="w-32 bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 99%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<div class="flex items-center justify-end space-x-space-sm opacity-90 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="View Analytics"><span class="material-symbols-outlined text-[20px]">analytics</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="Duplicate"><span class="material-symbols-outlined text-[20px]">content_copy</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" title="More Options"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footer -->
+<div class="px-space-lg py-space-md bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<span class="text-body-sm text-on-surface-variant">Showing <strong class="text-on-surface">1-5</strong> of <strong class="text-on-surface">142</strong> campaigns</span>
+<div class="flex items-center space-x-space-sm">
+<button class="px-space-md py-space-sm rounded-xl bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all text-label-md shadow-sm disabled:opacity-50" disabled="">Previous</button>
+<div class="flex items-center space-x-1 px-2">
+<button class="w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center font-label-md">1</button>
+<button class="w-8 h-8 rounded-lg text-on-surface-variant hover:bg-surface-container-high flex items-center justify-center font-label-md transition-colors">2</button>
+<button class="w-8 h-8 rounded-lg text-on-surface-variant hover:bg-surface-container-high flex items-center justify-center font-label-md transition-colors">3</button>
+<span class="text-on-surface-variant px-1">...</span>
+<button class="w-8 h-8 rounded-lg text-on-surface-variant hover:bg-surface-container-high flex items-center justify-center font-label-md transition-colors">29</button>
+</div>
+<button class="px-space-md py-space-sm rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-all text-label-md shadow-sm">Next</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Visual Insight / Feature Highlight Box -->
+<div class="px-space-lg py-space-md">
+<div class="bg-gradient-to-br from-surface-container-low via-surface-container to-secondary-container/30 rounded-xl p-space-xl flex flex-col md:flex-row items-center justify-between gap-space-xl shadow-sm">
+<div class="flex flex-col space-y-space-sm max-w-xl">
+<div class="flex items-center space-x-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">auto_awesome</span>
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-primary">AI-Powered Optimization</span>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Boost your email open rates using predictive send-time intelligence</h2>
+<p class="text-body-md text-on-surface-variant">Bluewave analyzes recipient historical engagement vectors to automatically deliver your scheduled broadcasts at the exact moment your users are most active.</p>
+</div>
+<div class="flex flex-col sm:flex-row items-center space-y-space-sm sm:space-y-0 sm:space-x-space-md w-full md:w-auto">
+<button class="w-full sm:w-auto bg-primary text-on-primary hover:bg-primary-container px-space-lg py-space-md rounded-xl font-label-md transition-all shadow-sm text-center">Enable Smart Send</button>
+<button class="w-full sm:w-auto bg-surface-container-lowest text-on-surface hover:bg-surface-container-high px-space-lg py-space-md rounded-xl font-label-md transition-all shadow-sm text-center">View Documentation</button>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

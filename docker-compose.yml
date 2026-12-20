@@ -1,0 +1,53 @@
+version: '3.8'
+
+services:
+  # Managed PostgreSQL for Bluewave database
+  postgres:
+    image: postgres:16-alpine
+    container_name: bluewave-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: bluewave
+      POSTGRES_PASSWORD: bluewave_secret_password
+      POSTGRES_DB: bluewave_db
+    ports:
+      - '5432:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./packages/db/schema.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U bluewave -d bluewave_db']
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Redis for BullMQ persistent worker queues
+  redis:
+    image: redis:7-alpine
+    container_name: bluewave-redis
+    restart: always
+    ports:
+      - '6379:6379'
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Mailpit: Local SMTP server & inbox inspector for testing test emails
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: bluewave-mailpit
+    restart: always
+    ports:
+      - '1025:1025' # SMTP port
+      - '8025:8025' # Webmail UI
+    environment:
+      MP_MAX_MESSAGES: 5000
+      MP_SMTP_AUTH_ACCEPT_ANY: 1
+
+volumes:
+  postgres_data:
+  redis_data:
