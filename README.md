@@ -2,7 +2,7 @@
 
 A Mailchimp-caliber email marketing studio and ESP platform built in Next.js 14 App Router, TypeScript, Tailwind CSS, and Lucide icons, styled in premium blue (`#071C44` navy, `#155DFC` royal blue, `#3B82F6` azure, and `#F7FAFF` canvas).
 
----
+---  
 
 ## 🚀 Quick Start & Local Testing
 
